@@ -1,1 +1,1 @@
-1. https://github.com/technext/fashi and https://technext.github.io/fashi/index.html
+https://github.com/technext/fashi and https://technext.github.io/fashi/index.html
